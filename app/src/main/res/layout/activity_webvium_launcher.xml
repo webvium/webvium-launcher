@@ -1,0 +1,16 @@
+<androidx.constraintlayout.motion.widget.MotionLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/motionLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layoutDescription="@xml/launcher_motion_scene">
+
+    <include
+        android:id="@+id/home"
+        layout="@layout/home_layout" />
+
+    <include
+        android:id="@+id/appDrawer"
+        layout="@layout/app_drawer_layout" />
+
+</androidx.constraintlayout.motion.widget.MotionLayout>
